@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:12:43-03:00",
+  "generated_at": "2026-11-29T12:15:12-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -140,15 +140,15 @@
     }
   ],
   "streaks": {
-    "total": 2086,
-    "current": 4,
+    "total": 2089,
+    "current": 6,
     "current_start": "2026-11-24",
-    "current_end": "2026-11-28",
+    "current_end": "2026-11-29",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1428,
-    "active_days": 239,
+    "days_tracked": 1429,
+    "active_days": 241,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
@@ -161,7 +161,7 @@
   "achievements": [
     {
       "title": "Commits",
-      "value": 2086,
+      "value": 2089,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

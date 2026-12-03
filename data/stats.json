@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:32:34-03:00",
+  "generated_at": "2026-12-03T03:31:06-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -10,12 +10,12 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/148589781?v=4",
     "followers": 4,
     "following": 5,
-    "public_repos": 11,
+    "public_repos": 12,
     "created_at": "2023-10-20T20:55:28Z"
   },
   "repos": {
-    "public_repos": 11,
-    "own_repos": 10,
+    "public_repos": 12,
+    "own_repos": 11,
     "forks_owned": 1,
     "stars": 5,
     "forks_received": 0,
@@ -96,37 +96,37 @@
     {
       "name": "Python",
       "bytes": 1317437,
-      "percent": 43.2
+      "percent": 42.5
     },
     {
       "name": "TypeScript",
       "bytes": 589551,
-      "percent": 19.3
+      "percent": 19.0
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 11.6
+      "percent": 11.4
     },
     {
       "name": "HTML",
-      "bytes": 336522,
-      "percent": 11.0
+      "bytes": 337228,
+      "percent": 10.9
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 6.3
-    },
-    {
-      "name": "CSS",
-      "bytes": 124472,
-      "percent": 4.1
+      "percent": 6.2
     },
     {
       "name": "JavaScript",
-      "bytes": 81676,
-      "percent": 2.7
+      "bytes": 132376,
+      "percent": 4.3
+    },
+    {
+      "name": "CSS",
+      "bytes": 126282,
+      "percent": 4.1
     },
     {
       "name": "Shell",
@@ -136,32 +136,32 @@
     {
       "name": "Otros",
       "bytes": 32450,
-      "percent": 1.1
+      "percent": 1.0
     }
   ],
   "streaks": {
-    "total": 2099,
-    "current": 8,
+    "total": 2115,
+    "current": 9,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-02",
+    "current_end": "2026-12-03",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1432,
-    "active_days": 243,
+    "days_tracked": 1433,
+    "active_days": 244,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
   "counts": {
-    "pull_requests": 44,
+    "pull_requests": 45,
     "merged_prs": 37,
-    "issues": 120
+    "issues": 125
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2099,
+      "value": 2115,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -170,7 +170,7 @@
     },
     {
       "title": "Repos",
-      "value": 10,
+      "value": 11,
       "tier": "A",
       "level": 3,
       "max_level": 6,
@@ -197,7 +197,7 @@
     },
     {
       "title": "Pull requests",
-      "value": 44,
+      "value": 45,
       "tier": "B",
       "level": 2,
       "max_level": 6,
@@ -206,7 +206,7 @@
     },
     {
       "title": "Issues",
-      "value": 120,
+      "value": 125,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

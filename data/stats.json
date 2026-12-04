@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:31:06-03:00",
+  "generated_at": "2026-12-04T11:28:52-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -95,60 +95,60 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 1317437,
-      "percent": 42.5
+      "bytes": 1551604,
+      "percent": 44.4
     },
     {
       "name": "TypeScript",
-      "bytes": 589551,
-      "percent": 19.0
+      "bytes": 590234,
+      "percent": 16.9
+    },
+    {
+      "name": "HTML",
+      "bytes": 479522,
+      "percent": 13.7
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 11.4
-    },
-    {
-      "name": "HTML",
-      "bytes": 337228,
-      "percent": 10.9
+      "percent": 10.1
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 6.2
+      "percent": 5.5
     },
     {
       "name": "JavaScript",
-      "bytes": 132376,
+      "bytes": 149082,
       "percent": 4.3
     },
     {
       "name": "CSS",
-      "bytes": 126282,
-      "percent": 4.1
+      "bytes": 128432,
+      "percent": 3.7
     },
     {
       "name": "Shell",
       "bytes": 22404,
-      "percent": 0.7
+      "percent": 0.6
     },
     {
       "name": "Otros",
       "bytes": 32450,
-      "percent": 1.0
+      "percent": 0.9
     }
   ],
   "streaks": {
-    "total": 2115,
-    "current": 9,
+    "total": 2133,
+    "current": 11,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-03",
+    "current_end": "2026-12-04",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1433,
-    "active_days": 244,
+    "days_tracked": 1434,
+    "active_days": 246,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
@@ -161,7 +161,7 @@
   "achievements": [
     {
       "title": "Commits",
-      "value": 2115,
+      "value": 2133,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

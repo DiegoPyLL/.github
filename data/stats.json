@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:22:36-03:00",
+  "generated_at": "2026-12-07T15:43:43-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -66,6 +66,19 @@
       "stars": 3
     },
     {
+      "name": "HackInfraFuturo",
+      "description": "Agente centralizador de registros públicos para personas y municipalidades",
+      "url": "https://github.com/DiegoPyLL/HackInfraFuturo",
+      "languages": [
+        "Python",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "PowerShell"
+      ],
+      "stars": 0
+    },
+    {
       "name": "Volutus_LandingPage",
       "description": "Página web oficial de Volutus SpA",
       "url": "https://github.com/VolutusDevelopment/Volutus_LandingPage",
@@ -90,77 +103,64 @@
         "TypeScript"
       ],
       "stars": 0
-    },
-    {
-      "name": "HackInfraFuturo",
-      "description": "Agente centralizador de registros públicos para personas y municipalidades",
-      "url": "https://github.com/DiegoPyLL/HackInfraFuturo",
-      "languages": [
-        "Python",
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "PowerShell"
-      ],
-      "stars": 0
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "bytes": 3486999,
-      "percent": 57.3
+      "bytes": 3591894,
+      "percent": 57.9
     },
     {
       "name": "TypeScript",
-      "bytes": 950925,
-      "percent": 15.6
+      "bytes": 1129125,
+      "percent": 18.2
     },
     {
       "name": "HTML",
-      "bytes": 488042,
-      "percent": 8.0
+      "bytes": 479832,
+      "percent": 7.7
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 5.8
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 312624,
-      "percent": 5.1
+      "percent": 5.7
     },
     {
       "name": "CSS",
-      "bytes": 241164,
-      "percent": 4.0
+      "bytes": 227966,
+      "percent": 3.7
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 3.2
+      "percent": 3.1
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 167793,
+      "percent": 2.7
     },
     {
       "name": "Shell",
-      "bytes": 25448,
+      "bytes": 23816,
       "percent": 0.4
     },
     {
       "name": "Otros",
-      "bytes": 35097,
+      "bytes": 36398,
       "percent": 0.6
     }
   ],
   "streaks": {
-    "total": 2249,
+    "total": 2297,
     "current": 13,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-06",
+    "current_end": "2026-12-07",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1436,
+    "days_tracked": 1437,
     "active_days": 248,
     "first_day": "2023-10-20",
     "exact_counts": true
@@ -174,7 +174,7 @@
   "achievements": [
     {
       "title": "Commits",
-      "value": 2249,
+      "value": 2297,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

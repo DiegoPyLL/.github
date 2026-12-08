@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:43:43-03:00",
+  "generated_at": "2026-12-08T14:49:39-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -108,73 +108,73 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 3591894,
-      "percent": 57.9
+      "bytes": 4041646,
+      "percent": 56.4
     },
     {
       "name": "TypeScript",
-      "bytes": 1129125,
-      "percent": 18.2
+      "bytes": 1239437,
+      "percent": 17.3
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 501947,
+      "percent": 7.0
     },
     {
       "name": "HTML",
-      "bytes": 479832,
-      "percent": 7.7
+      "bytes": 480796,
+      "percent": 6.7
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 5.7
+      "percent": 4.9
     },
     {
       "name": "CSS",
-      "bytes": 227966,
+      "bytes": 268020,
       "percent": 3.7
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 3.1
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 167793,
       "percent": 2.7
     },
     {
-      "name": "Shell",
-      "bytes": 23816,
-      "percent": 0.4
+      "name": "Solidity",
+      "bytes": 38784,
+      "percent": 0.5
     },
     {
       "name": "Otros",
-      "bytes": 36398,
+      "bytes": 45617,
       "percent": 0.6
     }
   ],
   "streaks": {
-    "total": 2297,
-    "current": 13,
+    "total": 2322,
+    "current": 15,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-07",
+    "current_end": "2026-12-08",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1437,
-    "active_days": 248,
+    "days_tracked": 1438,
+    "active_days": 250,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
   "counts": {
-    "pull_requests": 59,
-    "merged_prs": 49,
-    "issues": 133
+    "pull_requests": 60,
+    "merged_prs": 52,
+    "issues": 136
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2297,
+      "value": 2322,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -210,7 +210,7 @@
     },
     {
       "title": "Pull requests",
-      "value": 59,
+      "value": 60,
       "tier": "A",
       "level": 3,
       "max_level": 6,
@@ -219,7 +219,7 @@
     },
     {
       "title": "Issues",
-      "value": 133,
+      "value": 136,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:49:39-03:00",
+  "generated_at": "2026-12-09T17:09:40-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -10,12 +10,12 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/148589781?v=4",
     "followers": 4,
     "following": 5,
-    "public_repos": 13,
+    "public_repos": 12,
     "created_at": "2023-10-20T20:55:28Z"
   },
   "repos": {
-    "public_repos": 13,
-    "own_repos": 12,
+    "public_repos": 12,
+    "own_repos": 11,
     "forks_owned": 1,
     "stars": 5,
     "forks_received": 0,
@@ -66,9 +66,9 @@
       "stars": 3
     },
     {
-      "name": "HackInfraFuturo",
+      "name": "Barrioscopio",
       "description": "Agente centralizador de registros públicos para personas y municipalidades",
-      "url": "https://github.com/DiegoPyLL/HackInfraFuturo",
+      "url": "https://github.com/VolutusDevelopment/Barrioscopio",
       "languages": [
         "Python",
         "JavaScript",
@@ -108,73 +108,73 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 4041646,
-      "percent": 56.4
+      "bytes": 1470664,
+      "percent": 41.6
     },
     {
       "name": "TypeScript",
-      "bytes": 1239437,
-      "percent": 17.3
+      "bytes": 590234,
+      "percent": 16.7
     },
     {
       "name": "JavaScript",
-      "bytes": 501947,
-      "percent": 7.0
-    },
-    {
-      "name": "HTML",
-      "bytes": 480796,
-      "percent": 6.7
+      "bytes": 375834,
+      "percent": 10.6
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 4.9
+      "percent": 10.0
     },
     {
-      "name": "CSS",
-      "bytes": 268020,
-      "percent": 3.7
+      "name": "HTML",
+      "bytes": 337228,
+      "percent": 9.5
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 2.7
+      "percent": 5.4
+    },
+    {
+      "name": "CSS",
+      "bytes": 137593,
+      "percent": 3.9
     },
     {
       "name": "Solidity",
       "bytes": 38784,
-      "percent": 0.5
+      "percent": 1.1
     },
     {
       "name": "Otros",
-      "bytes": 45617,
-      "percent": 0.6
+      "bytes": 40257,
+      "percent": 1.1
     }
   ],
   "streaks": {
-    "total": 2322,
-    "current": 15,
+    "total": 2329,
+    "current": 16,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-08",
+    "current_end": "2026-12-09",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1438,
-    "active_days": 250,
+    "days_tracked": 1439,
+    "active_days": 251,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
   "counts": {
-    "pull_requests": 60,
-    "merged_prs": 52,
+    "pull_requests": 61,
+    "merged_prs": 53,
     "issues": 136
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2322,
+      "value": 2329,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -183,7 +183,7 @@
     },
     {
       "title": "Repos",
-      "value": 12,
+      "value": 11,
       "tier": "A",
       "level": 3,
       "max_level": 6,
@@ -210,7 +210,7 @@
     },
     {
       "title": "Pull requests",
-      "value": 60,
+      "value": 61,
       "tier": "A",
       "level": 3,
       "max_level": 6,

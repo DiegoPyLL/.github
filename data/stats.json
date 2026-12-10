@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:29:38-03:00",
+  "generated_at": "2026-12-10T19:06:42-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -54,7 +54,7 @@
     },
     {
       "name": "statfish",
-      "description": "Herramienta de generación de perfiles sintéticos agentica",
+      "description": "Herramienta de generación de perfiles sintéticos con investigación agéntica",
       "url": "https://github.com/DiegoPyLL/statfish",
       "languages": [
         "Python",
@@ -108,52 +108,52 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 1470664,
+      "bytes": 1639455,
       "percent": 39.4
     },
     {
-      "name": "TypeScript",
-      "bytes": 590234,
-      "percent": 15.8
+      "name": "JavaScript",
+      "bytes": 641677,
+      "percent": 15.4
     },
     {
-      "name": "JavaScript",
-      "bytes": 529456,
+      "name": "TypeScript",
+      "bytes": 590934,
       "percent": 14.2
+    },
+    {
+      "name": "HTML",
+      "bytes": 458825,
+      "percent": 11.0
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 9.4
+      "percent": 8.5
     },
     {
-      "name": "HTML",
-      "bytes": 338146,
-      "percent": 9.1
+      "name": "CSS",
+      "bytes": 201666,
+      "percent": 4.9
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 5.1
-    },
-    {
-      "name": "CSS",
-      "bytes": 180661,
-      "percent": 4.8
+      "percent": 4.6
     },
     {
       "name": "Solidity",
       "bytes": 38784,
-      "percent": 1.0
+      "percent": 0.9
     },
     {
       "name": "Otros",
       "bytes": 40257,
-      "percent": 1.1
+      "percent": 1.0
     }
   ],
   "streaks": {
-    "total": 2340,
+    "total": 2384,
     "current": 17,
     "current_start": "2026-11-24",
     "current_end": "2026-12-10",
@@ -168,13 +168,13 @@
   "counts": {
     "pull_requests": 61,
     "merged_prs": 53,
-    "issues": 138
+    "issues": 154
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2340,
+      "value": 2384,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -219,7 +219,7 @@
     },
     {
       "title": "Issues",
-      "value": 138,
+      "value": 154,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

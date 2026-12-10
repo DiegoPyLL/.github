@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="486" viewBox="0 0 860 486" role="img">
   <style>
     text { font-family: "Segoe UI", Ubuntu, "Helvetica Neue", Helvetica, Arial, sans-serif; }
     .card { fill: #0D1117; stroke: #30363D; }
@@ -8,9 +8,9 @@
     .rule { stroke: #30363D; }
     .track { fill: #21262D; }
   </style>
-  <rect class="card" x="0.5" y="0.5" width="859.0" height="469.0" rx="10"/>
+  <rect class="card" x="0.5" y="0.5" width="859.0" height="485.0" rx="10"/>
   <g transform="translate(28.0,24.0)">
-  <rect x="0.0" y="0.0" width="394.0" height="114.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <rect x="0.0" y="0.0" width="394.0" height="130.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
   <a href="https://github.com/ByFlopp/LosSimpsons_DeepLearning">
     <text class="head" x="14.0" y="29.0" font-size="16" font-weight="700">LosSimpsons_DeepLearning</text>
   </a>
@@ -22,56 +22,57 @@
   <rect x="190.2" y="80.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
   <text x="211.9" y="94.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
   <text class="key" x="380.0" y="94.0" font-size="13" text-anchor="end"></text>
-  <rect x="410.0" y="0.0" width="394.0" height="114.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <rect x="410.0" y="0.0" width="394.0" height="130.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
   <a href="https://github.com/DiegoPyLL/statfish">
     <text class="head" x="424.0" y="29.0" font-size="16" font-weight="700">statfish</text>
   </a>
-  <text class="key" x="424.0" y="50.0" font-size="11">Herramienta de generación de perfiles sintéticos agentica</text>
-  <rect x="424.0" y="80.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
-  <text x="445.7" y="94.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
-  <rect x="473.4" y="80.0" width="35.4" height="20" rx="4" fill="#89E051"/>
-  <text x="491.1" y="94.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">Shell</text>
-  <rect x="514.8" y="80.0" width="63.0" height="20" rx="4" fill="#F1E05A"/>
-  <text x="546.3" y="94.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">JavaScript</text>
-  <text class="key" x="790.0" y="94.0" font-size="13" text-anchor="end"></text>
-  <rect x="0.0" y="130.0" width="394.0" height="146.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text class="key" x="424.0" y="50.0" font-size="11">Herramienta de generación de perfiles sintéticos con</text>
+  <text class="key" x="424.0" y="66.0" font-size="11">investigación agéntica</text>
+  <rect x="424.0" y="96.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
+  <text x="445.7" y="110.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
+  <rect x="473.4" y="96.0" width="35.4" height="20" rx="4" fill="#89E051"/>
+  <text x="491.1" y="110.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">Shell</text>
+  <rect x="514.8" y="96.0" width="63.0" height="20" rx="4" fill="#F1E05A"/>
+  <text x="546.3" y="110.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">JavaScript</text>
+  <text class="key" x="790.0" y="110.0" font-size="13" text-anchor="end"></text>
+  <rect x="0.0" y="146.0" width="394.0" height="146.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
   <a href="https://github.com/VolutusDevelopment/Volutus_LandingPage">
-    <text class="head" x="14.0" y="159.0" font-size="16" font-weight="700">Volutus_LandingPage</text>
+    <text class="head" x="14.0" y="175.0" font-size="16" font-weight="700">Volutus_LandingPage</text>
   </a>
-  <text class="key" x="14.0" y="180.0" font-size="11">Página web oficial de Volutus SpA</text>
-  <rect x="14.0" y="210.0" width="39.0" height="20" rx="4" fill="#E34C26"/>
-  <text x="33.5" y="224.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">HTML</text>
-  <rect x="59.0" y="210.0" width="63.0" height="20" rx="4" fill="#F1E05A"/>
-  <text x="90.5" y="224.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">JavaScript</text>
-  <rect x="128.0" y="210.0" width="29.8" height="20" rx="4" fill="#663399"/>
-  <text x="142.9" y="224.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">CSS</text>
-  <text class="key" x="380.0" y="224.0" font-size="13" text-anchor="end"></text>
-  <rect x="410.0" y="130.0" width="394.0" height="146.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text class="key" x="14.0" y="196.0" font-size="11">Página web oficial de Volutus SpA</text>
+  <rect x="14.0" y="226.0" width="39.0" height="20" rx="4" fill="#E34C26"/>
+  <text x="33.5" y="240.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">HTML</text>
+  <rect x="59.0" y="226.0" width="63.0" height="20" rx="4" fill="#F1E05A"/>
+  <text x="90.5" y="240.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">JavaScript</text>
+  <rect x="128.0" y="226.0" width="29.8" height="20" rx="4" fill="#663399"/>
+  <text x="142.9" y="240.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">CSS</text>
+  <text class="key" x="380.0" y="240.0" font-size="13" text-anchor="end"></text>
+  <rect x="410.0" y="146.0" width="394.0" height="146.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
   <a href="https://github.com/DiegoPyLL/Hackathon-Huawei-Cloud-MaaS">
-    <text class="head" x="424.0" y="159.0" font-size="16" font-weight="700">Hackathon-Huawei-Cloud-MaaS</text>
+    <text class="head" x="424.0" y="175.0" font-size="16" font-weight="700">Hackathon-Huawei-Cloud-MaaS</text>
   </a>
-  <text class="key" x="424.0" y="180.0" font-size="11">Agente inteligente de respuesta a incidentes desarrollado para</text>
-  <text class="key" x="424.0" y="196.0" font-size="11">el Incident Response Hackathon de Huawei Cloud, utilizando</text>
-  <text class="key" x="424.0" y="212.0" font-size="11">MaaS de Kostra.</text>
-  <rect x="424.0" y="242.0" width="66.4" height="20" rx="4" fill="#012456"/>
-  <text x="457.2" y="256.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">PowerShell</text>
-  <rect x="496.4" y="242.0" width="60.0" height="20" rx="4" fill="#384D54"/>
-  <text x="526.4" y="256.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Dockerfile</text>
-  <rect x="562.4" y="242.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
-  <text x="584.1" y="256.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
-  <text class="key" x="790.0" y="256.0" font-size="13" text-anchor="end">⭐ 3</text>
-  <rect x="0.0" y="292.0" width="394.0" height="130.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text class="key" x="424.0" y="196.0" font-size="11">Agente inteligente de respuesta a incidentes desarrollado para</text>
+  <text class="key" x="424.0" y="212.0" font-size="11">el Incident Response Hackathon de Huawei Cloud, utilizando</text>
+  <text class="key" x="424.0" y="228.0" font-size="11">MaaS de Kostra.</text>
+  <rect x="424.0" y="258.0" width="66.4" height="20" rx="4" fill="#012456"/>
+  <text x="457.2" y="272.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">PowerShell</text>
+  <rect x="496.4" y="258.0" width="60.0" height="20" rx="4" fill="#384D54"/>
+  <text x="526.4" y="272.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Dockerfile</text>
+  <rect x="562.4" y="258.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
+  <text x="584.1" y="272.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
+  <text class="key" x="790.0" y="272.0" font-size="13" text-anchor="end">⭐ 3</text>
+  <rect x="0.0" y="308.0" width="394.0" height="130.0" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
   <a href="https://github.com/VolutusDevelopment/Barrioscopio">
-    <text class="head" x="14.0" y="321.0" font-size="16" font-weight="700">Barrioscopio</text>
+    <text class="head" x="14.0" y="337.0" font-size="16" font-weight="700">Barrioscopio</text>
   </a>
-  <text class="key" x="14.0" y="342.0" font-size="11">Agente centralizador de registros públicos para personas y</text>
-  <text class="key" x="14.0" y="358.0" font-size="11">municipalidades</text>
-  <rect x="14.0" y="388.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
-  <text x="35.7" y="402.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
-  <rect x="63.4" y="388.0" width="63.0" height="20" rx="4" fill="#F1E05A"/>
-  <text x="94.9" y="402.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">JavaScript</text>
-  <rect x="132.4" y="388.0" width="29.8" height="20" rx="4" fill="#663399"/>
-  <text x="147.3" y="402.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">CSS</text>
-  <text class="key" x="380.0" y="402.0" font-size="13" text-anchor="end"></text>
+  <text class="key" x="14.0" y="358.0" font-size="11">Agente centralizador de registros públicos para personas y</text>
+  <text class="key" x="14.0" y="374.0" font-size="11">municipalidades</text>
+  <rect x="14.0" y="404.0" width="43.4" height="20" rx="4" fill="#3572A5"/>
+  <text x="35.7" y="418.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Python</text>
+  <rect x="63.4" y="404.0" width="63.0" height="20" rx="4" fill="#F1E05A"/>
+  <text x="94.9" y="418.0" font-size="11" font-weight="600" fill="#0D1117" text-anchor="middle">JavaScript</text>
+  <rect x="132.4" y="404.0" width="29.8" height="20" rx="4" fill="#663399"/>
+  <text x="147.3" y="418.0" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">CSS</text>
+  <text class="key" x="380.0" y="418.0" font-size="13" text-anchor="end"></text>
   </g>
 </svg>

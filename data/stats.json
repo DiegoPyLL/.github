@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:09:40-03:00",
+  "generated_at": "2026-12-10T10:29:38-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -53,6 +53,32 @@
       "stars": 0
     },
     {
+      "name": "statfish",
+      "description": "Herramienta de generación de perfiles sintéticos agentica",
+      "url": "https://github.com/DiegoPyLL/statfish",
+      "languages": [
+        "Python",
+        "Shell",
+        "JavaScript",
+        "TypeScript",
+        "HTML"
+      ],
+      "stars": 0
+    },
+    {
+      "name": "Volutus_LandingPage",
+      "description": "Página web oficial de Volutus SpA",
+      "url": "https://github.com/VolutusDevelopment/Volutus_LandingPage",
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "CSS",
+        "Shell",
+        "Python"
+      ],
+      "stars": 0
+    },
+    {
       "name": "Hackathon-Huawei-Cloud-MaaS",
       "description": "Agente inteligente de respuesta a incidentes desarrollado para el Incident Response Hackathon de Huawei Cloud, utilizando MaaS de Kostra.",
       "url": "https://github.com/DiegoPyLL/Hackathon-Huawei-Cloud-MaaS",
@@ -77,74 +103,48 @@
         "PowerShell"
       ],
       "stars": 0
-    },
-    {
-      "name": "Volutus_LandingPage",
-      "description": "Página web oficial de Volutus SpA",
-      "url": "https://github.com/VolutusDevelopment/Volutus_LandingPage",
-      "languages": [
-        "HTML",
-        "JavaScript",
-        "CSS",
-        "Shell",
-        "Python"
-      ],
-      "stars": 0
-    },
-    {
-      "name": "CarFlip",
-      "description": "Plataforma Chilena que recopila publicaciones de vehiculos usados y los muestra en un portal. Normaliza los datos y los categoriza con IA para asignarle la etiqueta de \"Deal\" ",
-      "url": "https://github.com/DiegoPyLL/CarFlip",
-      "languages": [
-        "Python",
-        "Mako",
-        "JavaScript",
-        "Astro",
-        "TypeScript"
-      ],
-      "stars": 0
     }
   ],
   "languages": [
     {
       "name": "Python",
       "bytes": 1470664,
-      "percent": 41.6
+      "percent": 39.4
     },
     {
       "name": "TypeScript",
       "bytes": 590234,
-      "percent": 16.7
+      "percent": 15.8
     },
     {
       "name": "JavaScript",
-      "bytes": 375834,
-      "percent": 10.6
+      "bytes": 529456,
+      "percent": 14.2
     },
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 10.0
+      "percent": 9.4
     },
     {
       "name": "HTML",
-      "bytes": 337228,
-      "percent": 9.5
+      "bytes": 338146,
+      "percent": 9.1
     },
     {
       "name": "Kotlin",
       "bytes": 192077,
-      "percent": 5.4
+      "percent": 5.1
     },
     {
       "name": "CSS",
-      "bytes": 137593,
-      "percent": 3.9
+      "bytes": 180661,
+      "percent": 4.8
     },
     {
       "name": "Solidity",
       "bytes": 38784,
-      "percent": 1.1
+      "percent": 1.0
     },
     {
       "name": "Otros",
@@ -153,28 +153,28 @@
     }
   ],
   "streaks": {
-    "total": 2329,
-    "current": 16,
+    "total": 2340,
+    "current": 17,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-09",
+    "current_end": "2026-12-10",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1439,
-    "active_days": 251,
+    "days_tracked": 1440,
+    "active_days": 252,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
   "counts": {
     "pull_requests": 61,
     "merged_prs": 53,
-    "issues": 136
+    "issues": 138
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2329,
+      "value": 2340,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -219,7 +219,7 @@
     },
     {
       "title": "Issues",
-      "value": 136,
+      "value": 138,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

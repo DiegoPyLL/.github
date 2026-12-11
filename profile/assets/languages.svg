@@ -13,42 +13,42 @@
   <clipPath id="round"><rect x="0" y="0" width="804.0" height="14" rx="7.0"/></clipPath>
   <rect class="track" x="0" y="0" width="804.0" height="14" rx="7.0"/>
   <g clip-path="url(#round)">
-    <rect x="0.00" y="0" width="317.09" height="14" fill="#3572A5"/>
-    <rect x="317.09" y="0" width="123.94" height="14" fill="#F1E05A"/>
-    <rect x="441.03" y="0" width="114.28" height="14" fill="#3178C6"/>
-    <rect x="555.32" y="0" width="88.53" height="14" fill="#E34C26"/>
-    <rect x="643.84" y="0" width="68.41" height="14" fill="#FF5D01"/>
-    <rect x="712.25" y="0" width="39.44" height="14" fill="#663399"/>
-    <rect x="751.69" y="0" width="37.02" height="14" fill="#A97BFF"/>
-    <rect x="788.71" y="0" width="7.24" height="14" fill="#6E7681"/>
-    <rect x="795.95" y="0" width="8.05" height="14" fill="#8B949E"/>
+    <rect x="0.00" y="0" width="307.93" height="14" fill="#3572A5"/>
+    <rect x="307.93" y="0" width="149.54" height="14" fill="#F1E05A"/>
+    <rect x="457.48" y="0" width="108.54" height="14" fill="#3178C6"/>
+    <rect x="566.02" y="0" width="84.42" height="14" fill="#E34C26"/>
+    <rect x="650.44" y="0" width="65.12" height="14" fill="#FF5D01"/>
+    <rect x="715.56" y="0" width="38.59" height="14" fill="#663399"/>
+    <rect x="754.15" y="0" width="35.38" height="14" fill="#A97BFF"/>
+    <rect x="789.53" y="0" width="7.24" height="14" fill="#6E7681"/>
+    <rect x="796.76" y="0" width="7.24" height="14" fill="#8B949E"/>
   </g>
   <circle cx="6.0" cy="42.0" r="6" fill="#3572A5"/>
   <text class="val" x="20.0" y="47.0" font-size="13" font-weight="600">Python</text>
-  <text class="key" x="69.4" y="47.0" font-size="13">39.4%</text>
+  <text class="key" x="69.4" y="47.0" font-size="13">38.3%</text>
   <circle cx="274.0" cy="42.0" r="6" fill="#F1E05A"/>
   <text class="val" x="288.0" y="47.0" font-size="13" font-weight="600">JavaScript</text>
-  <text class="key" x="362.9" y="47.0" font-size="13">15.4%</text>
+  <text class="key" x="362.9" y="47.0" font-size="13">18.6%</text>
   <circle cx="542.0" cy="42.0" r="6" fill="#3178C6"/>
   <text class="val" x="556.0" y="47.0" font-size="13" font-weight="600">TypeScript</text>
-  <text class="key" x="630.9" y="47.0" font-size="13">14.2%</text>
+  <text class="key" x="630.9" y="47.0" font-size="13">13.5%</text>
   <circle cx="6.0" cy="66.0" r="6" fill="#E34C26"/>
   <text class="val" x="20.0" y="71.0" font-size="13" font-weight="600">HTML</text>
-  <text class="key" x="63.7" y="71.0" font-size="13">11.0%</text>
+  <text class="key" x="63.7" y="71.0" font-size="13">10.5%</text>
   <circle cx="274.0" cy="66.0" r="6" fill="#FF5D01"/>
   <text class="val" x="288.0" y="71.0" font-size="13" font-weight="600">Astro</text>
-  <text class="key" x="327.0" y="71.0" font-size="13">8.5%</text>
+  <text class="key" x="327.0" y="71.0" font-size="13">8.1%</text>
   <circle cx="542.0" cy="66.0" r="6" fill="#663399"/>
   <text class="val" x="556.0" y="71.0" font-size="13" font-weight="600">CSS</text>
-  <text class="key" x="587.7" y="71.0" font-size="13">4.9%</text>
+  <text class="key" x="587.7" y="71.0" font-size="13">4.8%</text>
   <circle cx="6.0" cy="90.0" r="6" fill="#A97BFF"/>
   <text class="val" x="20.0" y="95.0" font-size="13" font-weight="600">Kotlin</text>
-  <text class="key" x="63.7" y="95.0" font-size="13">4.6%</text>
+  <text class="key" x="63.7" y="95.0" font-size="13">4.4%</text>
   <circle cx="274.0" cy="90.0" r="6" fill="#6E7681"/>
   <text class="val" x="288.0" y="95.0" font-size="13" font-weight="600">Solidity</text>
   <text class="key" x="343.9" y="95.0" font-size="13">0.9%</text>
   <circle cx="542.0" cy="90.0" r="6" fill="#8B949E"/>
   <text class="val" x="556.0" y="95.0" font-size="13" font-weight="600">Otros</text>
-  <text class="key" x="595.0" y="95.0" font-size="13">1.0%</text>
+  <text class="key" x="595.0" y="95.0" font-size="13">0.9%</text>
   </g>
 </svg>

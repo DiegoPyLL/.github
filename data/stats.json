@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:59:25-03:00",
+  "generated_at": "2026-12-12T18:44:27-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -109,12 +109,12 @@
     {
       "name": "Python",
       "bytes": 1673153,
-      "percent": 38.3
+      "percent": 38.2
     },
     {
       "name": "JavaScript",
-      "bytes": 814659,
-      "percent": 18.6
+      "bytes": 825398,
+      "percent": 18.8
     },
     {
       "name": "TypeScript",
@@ -129,12 +129,12 @@
     {
       "name": "Astro",
       "bytes": 352322,
-      "percent": 8.1
+      "percent": 8.0
     },
     {
       "name": "CSS",
-      "bytes": 211025,
-      "percent": 4.8
+      "bytes": 213092,
+      "percent": 4.9
     },
     {
       "name": "Kotlin",
@@ -153,28 +153,28 @@
     }
   ],
   "streaks": {
-    "total": 2412,
-    "current": 18,
+    "total": 2434,
+    "current": 19,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-11",
+    "current_end": "2026-12-12",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1441,
-    "active_days": 253,
+    "days_tracked": 1442,
+    "active_days": 254,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
   "counts": {
     "pull_requests": 65,
     "merged_prs": 57,
-    "issues": 160
+    "issues": 162
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2412,
+      "value": 2434,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -219,7 +219,7 @@
     },
     {
       "title": "Issues",
-      "value": 160,
+      "value": 162,
       "tier": "SS",
       "level": 5,
       "max_level": 6,

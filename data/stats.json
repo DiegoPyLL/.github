@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:01:43-03:00",
+  "generated_at": "2026-12-14T21:52:54-03:00",
   "profile": {
     "login": "DiegoPyLL",
     "name": "Diego Peña y Lillo",
@@ -113,7 +113,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 825398,
+      "bytes": 825479,
       "percent": 18.8
     },
     {
@@ -153,28 +153,28 @@
     }
   ],
   "streaks": {
-    "total": 2498,
-    "current": 20,
+    "total": 2543,
+    "current": 21,
     "current_start": "2026-11-24",
-    "current_end": "2026-12-13",
+    "current_end": "2026-12-15",
     "longest": 42,
     "longest_start": "2026-08-28",
     "longest_end": "2026-10-08",
-    "days_tracked": 1443,
-    "active_days": 255,
+    "days_tracked": 1445,
+    "active_days": 256,
     "first_day": "2023-10-20",
     "exact_counts": true
   },
   "counts": {
-    "pull_requests": 85,
-    "merged_prs": 59,
-    "issues": 198
+    "pull_requests": 95,
+    "merged_prs": 63,
+    "issues": 210
   },
   "years_on_github": 3,
   "achievements": [
     {
       "title": "Commits",
-      "value": 2498,
+      "value": 2543,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
@@ -210,7 +210,7 @@
     },
     {
       "title": "Pull requests",
-      "value": 85,
+      "value": 95,
       "tier": "A",
       "level": 3,
       "max_level": 6,
@@ -219,7 +219,7 @@
     },
     {
       "title": "Issues",
-      "value": 198,
+      "value": 210,
       "tier": "SS",
       "level": 5,
       "max_level": 6,
